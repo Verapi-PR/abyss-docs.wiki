@@ -16,7 +16,7 @@ Fill in the attributes as follows:
 
 On Policies section:
 
-. Type on search field to find policy that you already created
+* Type on search field to find policy that you already created
 . Select policy from list
 
 On SLA section:
@@ -29,12 +29,12 @@ Fill in the attributes as follows:
 * SLA Performance
 
 
-.On Legal Agreement Section:
-. Fill in the attributes as follows:
-.. Legal Agreement Name
-.. Legal Agreement Description
-. Select Agreement Type from dropdown list
-. Select Document State
-. Fill Legal Agreement Link
-. Fill Document Text
+On Legal Agreement Section:
+Fill in the attributes as follows:
+* Legal Agreement Name
+* Legal Agreement Description
+* Select Agreement Type from dropdown list
+* Select Document State
+* Fill Legal Agreement Link
+* Fill Document Text
 ****
