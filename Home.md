@@ -6,13 +6,13 @@ You can create a License by following below steps:
 * Click ADD NEW button.
 
 
-.On General Information section:
-. Fill in the attributes as follows:
-.. License Name
-.. Lİcense Version
-.. Title
-.. Description
-. Select Visibility from dropdown list as Public or Private
+On General Information section:
+Fill in the attributes as follows:
+* License Name
+* Lİcense Version
+* Title
+* Description
+* Select Visibility from dropdown list as Public or Private
 
 .On Policies section:
 . Type on search field to find policy that you already created
