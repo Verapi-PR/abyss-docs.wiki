@@ -14,18 +14,19 @@ Fill in the attributes as follows:
 * Description
 * Select Visibility from dropdown list as Public or Private
 
-.On Policies section:
+On Policies section:
+
 . Type on search field to find policy that you already created
 . Select policy from list
 
-.On SLA section:
-. Fill in the attributes as follows:
-.. AL Tier Name
-.. SLA Description
-.. SLA Suport Haurs
-.. Availability
-.. SLA Blackout Hours Per Year
-.. SLA Performance
+On SLA section:
+Fill in the attributes as follows:
+* SLA Tier Name
+* SLA Description
+* SLA Suport Hours
+* Availability
+* SLA Blackout Hours Per Year
+* SLA Performance
 
 
 .On Legal Agreement Section:
