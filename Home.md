@@ -1,10 +1,10 @@
-== Create License
+Create License
 
 You can create a License by following below steps:
 
-****
-. Click My License on MANAGE section of sidemunu.
-. Click ADD NEW button.
+* Click My License on MANAGE section of sidemenu.
+* Click ADD NEW button.
+
 
 .On General Information section:
 . Fill in the attributes as follows:
