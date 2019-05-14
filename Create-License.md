@@ -37,5 +37,5 @@ Fill in the attributes as follows:
 * Fill Legal Agreement Link
 * Fill Document Text
 
-![createlicense](https://user-images.githubusercontent.com/46715554/57685412-7ab24a00-7640-11e9-9e13-406c9434ef77.jpg)
+
 
